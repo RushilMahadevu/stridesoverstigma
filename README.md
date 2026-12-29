@@ -1,5 +1,9 @@
 # 🏃‍♂️ Strides Over Stigma
 
+[Visit the project site](https://stridesoverstigma.com/)
+
+The September 2025 event listed on the site is in the past. Please skip the registration form.
+
 **A Next.js web application dedicated to promoting mental health awareness through community running events and storytelling.**  
 
 > This project features beautiful animations, a robust registration system, and a modern, accessible design.
@@ -56,24 +60,28 @@
 
 ---
 
-## 📂 Folder Structure
+## Run locally
 
-```bash
-.
-├── src/
-│   ├── app/
-│   │   ├── [page.tsx](http://_vscodecontentref_/0)         # Main landing page (all sections)
-│   │   ├── [page.tsx](http://_vscodecontentref_/1)   # Admin dashboard
-│   │   ├── [layout.tsx](http://_vscodecontentref_/2)       # Root layout and metadata
-│   │   └── [globals.css](http://_vscodecontentref_/3)      # Global and Tailwind styles
-│   ├── lib/
-│   │   └── [utils.ts](http://_vscodecontentref_/4)         # Utility functions (e.g., class merging)
-│   └── utils/
-│       └── registration.ts  # Firebase registration logic
-├── public/                  # Static assets (images, favicon, etc.)
-├── .env.local               # Firebase config (not committed)
-├── [tailwind.config.js](http://_vscodecontentref_/5)       # Tailwind CSS config
-└── [README.md](http://_vscodecontentref_/6)
+```sh
+git clone https://github.com/RushilMahadevu/stridesoverstigma.git
+cd stridesoverstigma
+npm ci
+```
+
+Use the [environment variables below](#local-firebase-configuration) with your own test Firebase project and a test Firestore database. Keep real registration records out of local development. Run `npm run dev` and open [localhost:3000](http://localhost:3000). Use fictional entries for any tests and check the project ID before submitting a form.
+
+## Project files
+
+```text
+src/app/page.tsx                Home page
+src/app/admin/page.tsx          Admin dashboard
+src/app/layout.tsx              Root layout and metadata
+src/app/globals.css             Global styles
+src/app/firebase.js             Firebase configuration
+src/app/utils/registration.js   Registration logic
+src/lib/utils.ts                Shared helpers
+public/                         Static assets
+tailwind.config.js              Tailwind configuration
 ```
 
 ---
@@ -90,7 +98,7 @@
 * 🧾 **Footer** – Contact information, social links, and copyright
 
 ### Admin Dashboard (`/admin`)
-* 🔐 **Login Interface** – Secure password authentication
+* 🔐 **Login Interface** – Admin login screen
 * 📊 **Analytics Overview** – Registration statistics and data visualization
 * 📋 **Registration Management** – View, filter, and manage participant data
 * 🗑️ **Data Controls** – Delete registrations with confirmation dialogs
@@ -98,9 +106,9 @@
 
 ---
 
-## 🔧 Environment Variables
+## Local Firebase configuration
 
-Create a `.env.local` file in the root directory:
+Create `.env.local` in the repository root with your test web app configuration. Keep this file out of Git. Client-side variables are public, so never put passwords or private keys in them.
 
 ```bash
 NEXT_PUBLIC_FIREBASE_API_KEY=
@@ -109,6 +117,7 @@ NEXT_PUBLIC_FIREBASE_PROJECT_ID=
 NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
 NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
 NEXT_PUBLIC_FIREBASE_APP_ID=
+NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=
 ```
 
 ---
@@ -139,7 +148,7 @@ interface Registration {
 * **Event Type**: 5K Run/Walk for Mental Health Awareness
 * **Projected Date**: September 6, 2025
 * **Location**: Reno, Nevada
-* **Registration**: Online via integrated form
+* **Registration**: Past event
 * **Management**: Real-time admin dashboard
 
 ---
@@ -155,7 +164,7 @@ interface Registration {
 
 📧 [stridesoverstigma@gmail.com](mailto:stridesoverstigma@gmail.com)  
 📸 [Instagram @strides.over.stigma](https://instagram.com/strides.over.stigma)  
-💻 [GitHub Repository](https://github.com/yourusername/strides-over-stigma)
+💻 [GitHub Repository](https://github.com/RushilMahadevu/stridesoverstigma)
 
 ---
 
